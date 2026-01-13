@@ -1,0 +1,21 @@
+form {
+  display: grid;
+  margin: 50px;
+  gap: 10px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+li {
+  width: 300px;
+  flex-shrink: 0;
+  box-shadow: 2px 3px 7px black;
+  padding: 10px;
+  box-sizing: border-box;
+}
